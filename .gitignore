@@ -1,0 +1,20 @@
+# Build outputs
+build/
+bin/
+obj/
+*.class
+*.exe
+*.dll
+*.pdb
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local outputs
+contactos.csv
+contactos.json
+/tmp/
