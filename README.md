@@ -94,3 +94,20 @@ Biblioteca Regional de Madrid "Joaquín ..."| 917288509 / 1728860 | biblio.regio
 ## Licencia
 
 Los datos consultados pertenecen al portal de datos abiertos de la Comunidad de Madrid y se rigen por sus condiciones de reutilización. Este script se proporciona como utilidad técnica.
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`src/dotnet/DirectorioCM/DirectorioCM.csproj`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/directorio-contactos-comunidad-madrid.cmd` / `windows/directorio-contactos-comunidad-madrid.ps1`, o el proyecto .NET: `src/dotnet/DirectorioCM/DirectorioCM.csproj` | `powershell -ExecutionPolicy Bypass -File windows\directorio-contactos-comunidad-madrid.ps1 --list` · `windows\directorio-contactos-comunidad-madrid.cmd` |
+| Android (APK) | `android/directorio-contactos-comunidad-madrid.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/directorio-contactos-comunidad-madrid.sh` | `bash termux/directorio-contactos-comunidad-madrid.sh --install` · `bash termux/directorio-contactos-comunidad-madrid.sh --list` · `bash termux/directorio-contactos-comunidad-madrid.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/directorio-contactos-comunidad-madrid · GitLab: https://gitlab.com/BENDER_5000/directorio-contactos-comunidad-madrid
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
