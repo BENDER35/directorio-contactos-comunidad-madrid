@@ -18,3 +18,7 @@ Thumbs.db
 contactos.csv
 contactos.json
 /tmp/
+
+sos_out/
+__pycache__/
+*.class
