@@ -119,3 +119,22 @@ python3 buscar_contactos.py --con-linkedin
 ```
 
 La columna `email_verificacion` indica el estado de cada correo (`ok_mx`, `sintaxis_ok_sin_mx`, `sintaxis_invalida`, `sin_correo_publicado`) y la columna `linkedin` contiene la página corporativa verificada cuando existe. Detalle por repositorio: `VERIFICACION_EMAIL_LINKEDIN_2026-12-13.md`.
+
+---
+
+## Versión para Linux de bajos recursos / equipos antiguos (release aparte)
+
+Se publica una release separada **`v2026.12.20-lowres`** pensada para equipos con pocos recursos o hardware antiguo.
+
+### Artefactos (según el proyecto)
+- `*-linux-portable.zip` / `.tar.gz`: paquete portable para Linux (scripts/JAR/binarios incluidos cuando aplica).
+- `*_all.deb` / `*_amd64.deb`: paquete Debian/Ubuntu.
+- `*-windows-x64.zip`: ejecutable/paquete para Windows x64 (cuando aplica).
+- `*-linux-x64.zip`, `*-linux-arm64.zip`, `*-linux-armhf.zip`: binarios Linux (cuando aplica).
+- `*.jar`: ejecutable Java (requiere JRE 8+), opción ligera para equipos antiguos.
+
+### Recomendaciones para equipos antiguos / bajos recursos
+- Preferir el binario/script/ JAR más simple (menor RAM/CPU).
+- En Linux usar `.deb` o el paquete portable `.tar.gz`.
+- Evitar modos con historial completo o ejecución paralela masiva; usar opciones de límite cuando existan.
+- No requiere GPU ni servicios en segundo plano.
